@@ -28,13 +28,13 @@
 
 <h2>个人简介</h2>
 <div class="sec">
-  <p>东京大学大学院（<b>HeiLab</b>）博士在读，师从割泽伸一教授与伴祐树副教授。研究方向为整合脑电、心电、皮肤电、呼吸等多种生物信号与AI建模，构建睡眠质量的定量评价指标，并在与大金工业的共同研究中，通过空调等睡眠环境的自适应控制调节温热舒适度、提升夜间身心恢复。经四段企业实习、产学共同研究与创业实践（<b>Elephane</b>：具身智能、下一代可穿戴传感），具备<b>从概念到落地</b>的全流程能力：AI Agent与模型开发、计算机视觉、生物数据分析、数据库搭建与前后端通信、UI/UX设计、数字角色建模、可穿戴设备设计及市场分析。研究兴趣：睡眠科学、人机交互、生物信号分析、AI医疗健康。</p>
+  <p>东京大学大学院（<b>HeiLab</b>）博士在读，师从割泽伸一教授与伴祐树副教授。研究方向为整合脑电、心电、皮肤电、呼吸等多种生物信号与AI建模，构建睡眠质量的定量评价指标，并在与大金工业的共同研究中，通过空调等睡眠环境的自适应控制调节温热舒适度、提升夜间身心恢复；另在与Pokka Sapporo的共同研究中负责基于心电与PPG的无袖带血压估计。经四段企业实习、产学共同研究与创业实践（<b>Elephane</b>：具身智能、下一代可穿戴传感；<b>MOFURA</b>：猫用智能项圈，合伙人），具备<b>从概念到落地</b>的全流程能力：AI Agent与模型开发、计算机视觉、生物数据分析、数据库搭建与前后端通信、UI/UX设计、数字角色建模、可穿戴设备设计及市场分析。研究兴趣：睡眠科学、人机交互、生物信号分析、AI医疗健康。</p>
 </div>
 
 <h2>教育经历</h2>
 <div class="sec">
   <div class="entry">
-    <div class="head"><span class="title">博士研究生，环境工程<span class="dash"> — </span>东京大学</span><span class="date">2024.10 – 至今</span></div>
+    <div class="head"><span class="title">博士研究生，环境工程<span class="dash"> — </span>东京大学</span><span class="date">2024.10 – 2027.09（预计）</span></div>
     <div class="note">研究：基于生物信号（脑电、心电、皮肤电、呼吸）与AI建模的睡眠质量及身心恢复定量化。目前研究利用体温与生理时间序列提前5分钟预测热舒适感受（18名被试，Macro-F1 0.70–0.76）。</div>
   </div>
   <div class="entry">
@@ -54,17 +54,23 @@
     <div class="note">与道路基础设施相关企业的共同研究（成果尚未发表，细节保密）。</div>
     <ul class="bul">
       <li>面向基础设施巡检照片，构建无需训练的图像分割流程：每类设备只需少量标注样例，无需收集数据集或重新训练模型。</li>
-      <li>结合视觉语言模型（VLM）的少样本提示定位与SAM 2.1像素级分割，并通过自动校验对低置信度掩膜进行重选或剔除，再交给后续的状态评估。</li>
-      <li>针对VLM输出格式不一致、响应截断等问题，实现健壮解析与自动重试，提升流程稳定性。</li>
+      <li>结合VLM少样本提示定位与SAM 2.1像素级分割，并自动校验、重选或剔除低置信度掩膜。</li>
     </ul>
   </div>
   <div class="entry">
     <div class="head"><span class="title">数据科学家<span class="dash"> — </span>株式会社松尾研究所（Matsuo Institute）</span><span class="date">2025.06 – 至今</span></div>
     <ul class="bul">
-      <li>开发算法，对员工在办公室内的移动/行为模式与工作生产力之间的关系进行定量化与可视化。</li>
-      <li>基于先行研究对长期、大规模实验数据提出假设，反复进行统计验证，得出有助于办公空间设计与员工绩效提升的洞见。</li>
-      <li>与客户紧密协作，对齐分析目标与方向，使成果直接服务于实际业务需求。成果发表于JSAI 2026，与Itoki的共同研究也在新闻稿（2026年7月）中报道。</li>
+      <li>开发算法，对员工在办公室内的移动/行为模式与工作生产力之间的关系进行定量化与可视化；基于先行研究对长期、大规模实验数据提出假设并反复进行统计验证。</li>
+      <li>与客户紧密协作对齐分析目标；成果发表于JSAI 2026，与Itoki的共同研究见诸新闻稿（2026年7月）。</li>
       <li>2026年7月起参与另一项目（进行中）：改良利用空调检修专业知识与全屋空调运行日志进行问题分析的AI。</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="head"><span class="title">产学共同研究（无袖带血压估计）<span class="dash"> — </span>东京大学</span><span class="date">2024.12 – 至今</span></div>
+    <div class="note">与Pokka Sapporo Food &amp; Beverage的共同研究；与一名硕士生两人推进，本人负责血压估计算法。</div>
+    <ul class="bul">
+      <li>基于心电与PPG实现无袖带血压估计：由脉搏到达时间与脉搏波形特征估计血压，并用袖带血压校准，面向日常长时间监测。</li>
+      <li>数据来自以1 kHz同步记录三导联心电与太阳穴PPG的背心式可穿戴系统，以及28人的应激任务实验（同步测量袖带参考血压）；成果在BIOSIGNALS 2026发表（Abstract，第二作者）。</li>
     </ul>
   </div>
   <div class="entry">
@@ -76,14 +82,13 @@
   <div class="entry">
     <div class="head"><span class="title">研究助理（RA）<span class="dash"> — </span>东京大学 大学院新领域创成科学研究科</span><span class="date">2025.04 – 2026.03</span></div>
     <ul class="bul">
-      <li>设计并试制用于生物反馈减压的气动式呼吸引导设备（泵驱动电路、定制PCB、Arduino固件），并设计实验流程与仰卧位UI。</li>
+      <li>设计并试制生物反馈减压用气动式呼吸引导设备（泵驱动电路、定制PCB、Arduino固件），并设计实验流程与仰卧位UI。</li>
     </ul>
   </div>
   <div class="entry">
     <div class="head"><span class="title">AI工程师<span class="dash"> — </span>株式会社metatech</span><span class="date">2024.12 – 2025.09</span></div>
     <ul class="bul">
-      <li>开发结合AI与元宇宙技术的AI前台接待系统，应对服务业人手短缺问题。</li>
-      <li>实现按使用场景（酒店、景点、学校等）切换专用数据库的应答机制，以及基于语音识别的问询应答与设施导览功能。演示版于2025年4月在Teamz Web3 Summit展出。</li>
+      <li>开发结合AI与元宇宙技术的AI前台接待系统：按使用场景（酒店、景点、学校等）切换专用数据库的应答机制，以及基于语音识别的问询应答与设施导览；演示版于2025年4月在Teamz Web3 Summit展出。</li>
     </ul>
   </div>
   <div class="entry">
@@ -97,15 +102,19 @@
   <div class="entry">
     <div class="head"><span class="title">算法开发实习生<span class="dash"> — </span>株式会社Healthcarevision</span><span class="date">2023.09 – 2024.09</span></div>
     <ul class="bul">
-      <li>开发非侵入式光学血糖测量算法：以光照射指尖，将血管反射光谱作为训练数据构建机器学习模型，无需采血即可估计血糖值。</li>
-      <li>估计精度达到±15%以内；搭载该算法的设备在CES 2024上展出并广受好评。</li>
+      <li>开发非侵入式光学血糖测量算法：以光照射指尖，将血管反射光谱作为训练数据构建机器学习模型，无需采血即可估计血糖值；估计精度±15%以内，搭载该算法的设备在CES 2024展出。</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="head"><span class="title">合伙人<span class="dash"> — </span>MOFURA（猫用智能项圈与App）</span><span class="date">2026.10 – 至今</span></div>
+    <ul class="bul">
+      <li>面向日本市场开发带通信功能的猫用智能项圈与配套App；负责硬件设计、功能定义（活动量、行为识别、越界通知与位置查询等）、App设计、数据库搭建及App内数字猫的制作。</li>
     </ul>
   </div>
   <div class="entry">
     <div class="head"><span class="title">团队成员<span class="dash"> — </span>Elephane（elephane.ai）</span><span class="date">2025 – 至今</span></div>
     <ul class="bul">
-      <li>早期创业公司：面向LLM搜索时代提升品牌曝光的GEO/AI网络服务，以及具身智能硬件（AI眼镜、BCI可穿戴设备）。</li>
-      <li>负责传感与生理信号处理方向。</li>
+      <li>早期创业公司：面向LLM搜索时代提升品牌曝光的GEO/AI网络服务，以及具身智能硬件（AI眼镜、BCI可穿戴设备）；负责传感与生理信号处理方向。</li>
     </ul>
   </div>
 </div>
@@ -114,11 +123,9 @@
 <div class="sec">
   <div class="entry">
     <div class="head"><span class="title">队长<span class="dash"> — </span>第9届数据科学大赛（东京大学），Mikki团队</span><span class="date">2026.06 – 2026.09</span></div>
-    <div class="note">东京大学数理・信息教育研究中心产业界联盟主办的真实数据分析竞赛；从20余支队伍中荣获特别奖。</div>
     <ul class="bul">
       <li>基于ADK Marketing Solutions提供的消费者调查数据，围绕「如何选择联名IP」这一课题，带领团队在约三个月内完成数据分析、商业提案与用户访谈。</li>
-      <li>利用解释性Rasch模型（项目反应理论）分离个人购买倾向与各IP的购买门槛，并用未参与训练的年度数据验证。</li>
-      <li>开发AI Agent「Mikki Copilot」，支持企划人员通过对话比较候选IP并获得附出处的回答；结合对销售、咨询从业者的试用访谈，提出商业价值测算与验证计划。</li>
+      <li>利用解释性Rasch模型（项目反应理论）分离个人购买倾向与各IP的购买门槛，并用未参与训练的年度数据验证；开发AI Agent「Mikki Copilot」，支持企划人员通过对话比较候选IP。</li>
     </ul>
   </div>
 </div>
@@ -132,19 +139,17 @@
     <li><b>Wang C, et al. "Estimating Daytime Productivity from Sleep-Time Biosignals with a Reduced Feature Set."</b> <i>World Sleep, 526, 2025.</i></li>
     <li><b>Wang C, et al. "Constructing a Transformer-Based Model to Infer Daytime Productivity from Biometric Information During Sleep."</b> <i>Human Systems Engineering and Design 158 (2024): 175.</i></li>
   </ol>
-  <div class="more">另有国内学术会议报告4件（JSAI、IPSJ、JSSR）；期刊论文投稿中（Journal of Sleep Research）。</div>
+  <div class="more">另有无袖带血压监测Abstract 1件（BIOSIGNALS 2026，第二作者）、国内学术会议报告4件（JSAI、IPSJ、JSSR）；期刊论文投稿中（Journal of Sleep Research）。</div>
 </div>
 
 <h2>获奖情况</h2>
 <div class="sec">
   <ul class="awards">
-    <li><b>特别奖</b>，第9届数据科学大赛（东京大学数理・信息教育研究中心） <span class="yr">2026</span></li>
+    <li><b>特别奖</b>（20余支队伍中），第9届数据科学大赛（东京大学数理・信息教育研究中心） <span class="yr">2026</span></li>
     <li><b>青年研究者奖（Young Investigator Award）</b>，亚洲睡眠医学会 <span class="yr">2025</span></li>
     <li><b>味之素奖学金</b>，味之素奖学会 <span class="yr">2025.4–2027.3</span></li>
-    <li><b>非侵入式血糖监测演示展出</b>，CES 2024（株式会社Healthcarevision）</li>
     <li><b>最佳演示奖</b>，AWS Robot Delivery Challenge（定制化组） <span class="yr">2021</span></li>
     <li><b>文部科学省外国人留学生学习奖励费</b>，日本学生支援机构（JASSO） <span class="yr">2018–2019 &amp; 2016–2017</span></li>
-    <li><b>16强</b>，银杏杯（Icho Cup）英语辩论赛 <span class="yr">2019</span></li>
     <li><b>二等奖</b>，中国省级信息学奥林匹克竞赛 <span class="yr">2014</span></li>
   </ul>
 </div>
@@ -154,12 +159,11 @@
   <table class="skills">
     <tr><th>语言</th><td>中文（母语）、日语（商务）、英语（商务）</td></tr>
     <tr><th>AI与模型</th><td>AI Agent设计与开发（LLM编排、工具调用、Hugging Face API）；RAG系统设计（分块优化；向量数据库：Chroma / FAISS / Pinecone / pgvector）；机器学习/深度学习建模（Python, PyTorch, TensorFlow, scikit-learn, C++；Transformer时序模型）；计算机视觉（SAM 2.1分割、VLM少样本提示）</td></tr>
-    <tr><th>生物数据分析</th><td>多模态生物信号（脑电、心电、皮肤电、呼吸、体动）处理与融合；信号处理、时间序列分析、统计建模与验证（MATLAB, R）；实时生理数据采集（Biosignalsplux、LSL）</td></tr>
-    <tr><th>数据库与全栈</th><td>数据库设计与搭建（向量数据库、Firebase）；前后端通信与API集成（实时数据传输、语音交互、设备控制）；AWS (Polly, S3)</td></tr>
+    <tr><th>生物数据分析</th><td>多模态生物信号（脑电、心电、皮肤电、呼吸、体动）处理与融合；信号处理、时间序列分析、统计建模与验证（MATLAB, R）；基于心电与PPG的无袖带血压估计；实时生理数据采集（Biosignalsplux、LSL）</td></tr>
+    <tr><th>数据库与全栈</th><td>数据库设计与搭建（向量数据库、Firebase）；前后端通信与API集成（实时数据传输、语音交互、设备控制）；AWS (Polly, S3)；Git/GitHub, Jupyter, VS Code；Arduino、PCB设计</td></tr>
     <tr><th>设计与建模</th><td>UI/UX设计（界面与交互原型；Photoshop, Canva）；数字猫咪等3D数字角色建模（Unity, TouchDesigner, OpenCV）</td></tr>
-    <tr><th>可穿戴设备</th><td>可穿戴设备概念与原型设计（生理传感硬件、AI眼镜、BCI可穿戴设备、智能握柄设备）</td></tr>
+    <tr><th>可穿戴设备</th><td>可穿戴设备概念与原型设计（生理传感硬件、AI眼镜、BCI可穿戴设备、智能握柄设备、猫用智能项圈）</td></tr>
     <tr><th>商业与落地</th><td>市场分析与需求定义；从概念、原型到产品发布的全流程推进（CES 2024、Teamz Web3 Summit展出经验）</td></tr>
-    <tr><th>工具与平台</th><td>Git/GitHub, Jupyter, VS Code, Google Colab；Arduino、PCB设计</td></tr>
     <tr><th>软技能</th><td>英语辩论（银杏杯16强、8强）；研究汇报与海报制作；跨学科团队协作与项目管理；UTSIP导师</td></tr>
   </table>
 </div>

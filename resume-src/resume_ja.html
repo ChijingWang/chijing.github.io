@@ -28,13 +28,13 @@
 
 <h2>プロフィール</h2>
 <div class="sec">
-  <p><b>東京大学大学院（HeiLab）</b>博士課程に在籍。割澤伸一教授・伴祐樹准教授の指導のもと、脳波・心電・皮膚電位・呼吸などの生体情報とAIモデルを統合した睡眠の質の定量評価指標の開発、および空調などを用いた睡眠環境の適応制御による温熱快適性・回復の向上に、ダイキン工業との共同研究として取り組む。RAGシステムの設計・実装やVLMを用いた画像認識など、AIエンジニアリングの実務経験を持ち、具身AIと次世代ウェアラブルセンシングに取り組むスタートアップ<b>Elephane</b>のチームメンバーとしても活動。研究分野：睡眠科学、ヒューマンコンピュータインタラクション、生体信号解析、AI医療技術。</p>
+  <p><b>東京大学大学院（HeiLab）</b>博士課程に在籍。割澤伸一教授・伴祐樹准教授の指導のもと、脳波・心電・皮膚電位・呼吸などの生体情報とAIモデルを統合した睡眠の質の定量評価指標の開発、および空調などを用いた睡眠環境の適応制御による温熱快適性・回復の向上に、ダイキン工業との共同研究として取り組む。ポッカサッポロとの共同研究では、心電・脈波（PPG）によるカフレス血圧推定を担当。RAGシステムの設計・実装やVLMを用いた画像認識など、AIエンジニアリングの実務経験を持ち、具身AIと次世代ウェアラブルセンシングに取り組むスタートアップ<b>Elephane</b>のチームメンバー、猫用スマート首輪<b>MOFURA</b>のパートナーとしても活動。研究分野：睡眠科学、HCI、生体信号解析、AI医療技術。</p>
 </div>
 
 <h2>学歴</h2>
 <div class="sec">
   <div class="entry">
-    <div class="head"><span class="title">博士後期課程、環境工学<span class="dash"> — </span>東京大学</span><span class="date">2024.10 – 現在</span></div>
+    <div class="head"><span class="title">博士後期課程、環境工学<span class="dash"> — </span>東京大学</span><span class="date">2024.10 – 2027.09（修了見込み）</span></div>
     <div class="note">研究：生体信号（脳波・心電・皮膚電位・呼吸）とAIモデルを用いた睡眠の質・心身回復の定量化。現在は体温・生理時系列から5分先の温熱快適性を予測（18名、Macro-F1 0.70〜0.76）。</div>
   </div>
   <div class="entry">
@@ -55,16 +55,22 @@
     <ul class="bul">
       <li>インフラ点検写真向けに、学習不要の画像セグメンテーション・パイプラインを構築中。設備の種類ごとに数組の見本を与えるだけで対応でき、データセット収集や再学習が不要。</li>
       <li>VLMのFew-Shotプロンプトによる対象の定位とSAM 2.1による画素単位の領域抽出を組み合わせ、信頼度の低いマスクは自動検証で再選択・棄却してから後段の状態判定へ渡す。</li>
-      <li>VLM出力の形式不一致や応答の途中切れに対し、頑健なパーサと自動リトライを実装して安定化。</li>
     </ul>
   </div>
   <div class="entry">
     <div class="head"><span class="title">データサイエンティスト<span class="dash"> — </span>株式会社松尾研究所</span><span class="date">2025.06 – 現在</span></div>
     <ul class="bul">
-      <li>オフィス内の従業員の移動・行動パターンと業務生産性の関係を定量化・可視化するアルゴリズムを開発。</li>
-      <li>長期間・大規模な実験データに対し先行研究をもとに仮説を立案し、統計的検証を繰り返してオフィス設計・従業員パフォーマンス向上に貢献する知見を導出。</li>
+      <li>オフィス内の従業員の移動・行動パターンと業務生産性の関係を定量化・可視化するアルゴリズムを開発。長期間・大規模な実験データに対し、先行研究に基づく仮説立案と統計的検証を反復。</li>
       <li>クライアントと密に連携し、成果を実務ニーズに直結。成果はJSAI2026にて発表し、イトーキとの共同研究としてプレスリリース（2026年7月）でも紹介。</li>
-      <li>2026年7月より別プロジェクト（進行中）：空調の点検・修理の専門知識と全館空調の運転ログを用いて不具合を分析するAIの改良・改善。</li>
+      <li>2026年7月より、空調の修理知識と全館空調の運転ログから不具合を分析するAIの改良に従事（進行中）。</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="head"><span class="title">産学共同研究（カフレス血圧推定）<span class="dash"> — </span>東京大学</span><span class="date">2024.12 – 現在</span></div>
+    <div class="note">ポッカサッポロフード＆ビバレッジとの共同研究。修士学生と2名で推進し、血圧推定アルゴリズムを担当。</div>
+    <ul class="bul">
+      <li>心電とPPG（脈波）からカフを使わずに血圧を推定。脈波到達時間と脈波波形の特徴量を用い、カフ血圧で校正して、日常生活下の長時間モニタリングに適用。</li>
+      <li>データは、3誘導心電とこめかみPPGを1 kHzで同期計測するベスト型ウェアラブルシステムと、28名のストレス課題実験（カフ血圧を同時計測）から取得。BIOSIGNALS 2026で発表（Abstract、第二著者）。</li>
     </ul>
   </div>
   <div class="entry">
@@ -82,8 +88,7 @@
   <div class="entry">
     <div class="head"><span class="title">AIエンジニア<span class="dash"> — </span>株式会社metatech</span><span class="date">2024.12 – 2025.09</span></div>
     <ul class="bul">
-      <li>AIとメタバース技術を組み合わせたAIレセプション（AI受付システム）を開発。</li>
-      <li>利用シーン（ホテル・観光地・学校など）ごとに専用データベースを切り替えて応答する仕組みと、音声認識による問い合わせ対応・施設案内機能を構築。デモ版は2025年4月のTeamz Web3 Summitにて展示。</li>
+      <li>AIとメタバース技術を組み合わせたAI受付システムを開発。利用シーン（ホテル・観光地・学校など）ごとに専用データベースを切り替える応答機構と、音声認識による問い合わせ対応・施設案内を構築。デモ版はTeamz Web3 Summit（2025年4月）で展示。</li>
     </ul>
   </div>
   <div class="entry">
@@ -91,22 +96,25 @@
     <div class="note">共創空間デザインプロジェクト（ダイキン工業との共同研究）：良質な睡眠環境の実現。</div>
     <ul class="bul">
       <li>最大36名規模の宿泊型睡眠実験で、睡眠中の心電・皮膚電位・呼吸・体動など多種類の生体信号を解析。脳波を使わないTransformerモデルで翌朝の反応時間（R² 0.68〜0.77）と眠気（F1最大0.81）を推定。</li>
-      <li>さらにリアルタイム生体情報を用いたエアコン自動制御システム（2分ごとに設定温度を更新）を構築・効果検証。5名のパイロット実験で、起床後の温冷感が固定温度の場合より中立に近づいた。国際学会4件・国内学会3件で発表。</li>
+      <li>リアルタイム生体情報によるエアコン自動制御システム（2分ごとに設定温度を更新）を構築。5名のパイロット実験で、起床後の温冷感が固定温度の場合より中立に近づいた。国際学会4件・国内学会3件で発表。</li>
     </ul>
   </div>
   <div class="entry">
     <div class="head"><span class="title">アルゴリズム開発 インターン<span class="dash"> — </span>株式会社Healthcarevision</span><span class="date">2023.09 – 2024.09</span></div>
     <ul class="bul">
-      <li>非侵襲的光学式血糖値計測アルゴリズムを開発。指に光を照射し、血管からの反射光スペクトルを学習データとして機械学習モデルを構築し、針を刺さずに血糖値を推定。</li>
-      <li>±15%以内の推定精度を達成し、本デバイスは2024年のCESにて展示・好評。</li>
+      <li>非侵襲的光学式血糖値計測アルゴリズムを開発。指に光を照射し、血管からの反射光スペクトルから機械学習モデルで針を刺さずに血糖値を推定。±15%以内の推定精度を達成し、搭載デバイスはCES 2024にて展示。</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="head"><span class="title">パートナー<span class="dash"> — </span>MOFURA（猫用スマート首輪・アプリ）</span><span class="date">2026.10 – 現在</span></div>
+    <ul class="bul">
+      <li>日本市場向けに、通信機能付きの猫用スマート首輪と連携アプリを開発。ハードウェア設計、機能定義（活動量、行動識別、安全エリア外通知・位置確認など）、アプリ設計、データベース構築、アプリ内デジタル猫の制作を担当。</li>
     </ul>
   </div>
   <div class="entry">
     <div class="head"><span class="title">チームメンバー<span class="dash"> — </span>Elephane（elephane.ai）</span><span class="date">2025 – 現在</span></div>
-    <div class="note">2領域に取り組む初期段階スタートアップ。</div>
     <ul class="bul">
-      <li>LLM検索環境でのブランド露出を高めるGEO/AIウェブサービスと、AIメガネ・BCIウェアラブルを含む具身AIハードウェアの2領域に取り組む。</li>
-      <li>センシング・生理信号処理の方向性を担当。</li>
+      <li>LLM検索環境でのブランド露出を高めるGEO/AIウェブサービスと、AIメガネ・BCIウェアラブルを含む具身AIハードウェアに取り組む初期段階スタートアップ。センシング・生理信号処理の方向性を担当。</li>
     </ul>
   </div>
 </div>
@@ -115,11 +123,9 @@
 <div class="sec">
   <div class="entry">
     <div class="head"><span class="title">チームリーダー<span class="dash"> — </span>第9回データサイエンスコンテスト（東京大学）、Mikkiチーム</span><span class="date">2026.06 – 2026.09</span></div>
-    <div class="note">数理・情報教育研究センター 産業界コンソーシアム主催の実データ分析コンテスト。20以上のチーム中、特別賞を受賞。</div>
     <ul class="bul">
       <li>ADKマーケティング・ソリューションズ提供の消費者調査データを用い、「コラボするIPをどう選ぶか」をテーマに、約3か月でデータ分析・事業提案・ユーザーインタビューまでチームを率いて推進。</li>
-      <li>説明的Raschモデル（項目反応理論）で個人の購買傾向とIPごとの購入ハードルを分離し、学習に用いていない年度のデータで検証。</li>
-      <li>企画担当者が会話で候補IPを比較できるAIエージェント「Mikki Copilot」（出典付き回答）を開発し、営業・コンサルティング経験者への試用インタビューを踏まえて事業価値と実証計画を提案。</li>
+      <li>説明的Raschモデル（項目反応理論）で個人の購買傾向とIPごとの購入ハードルを分離し、学習に用いていない年度のデータで検証。候補IPを会話で比較できるAIエージェント「Mikki Copilot」を開発。</li>
     </ul>
   </div>
 </div>
@@ -133,19 +139,17 @@
     <li><b>Wang C, et al. "Estimating Daytime Productivity from Sleep-Time Biosignals with a Reduced Feature Set."</b> <i>World Sleep, 526, 2025.</i></li>
     <li><b>Wang C, et al. "Constructing a Transformer-Based Model to Infer Daytime Productivity from Biometric Information During Sleep."</b> <i>Human Systems Engineering and Design 158 (2024): 175.</i></li>
   </ol>
-  <div class="more">＋ 国内学会発表4件（JSAI、IPSJ、JSSR）。Journal of Sleep Research に論文投稿中。</div>
+  <div class="more">＋ カフレス血圧モニタリングのAbstract（BIOSIGNALS 2026、第二著者）、国内学会発表4件（JSAI、IPSJ、JSSR）。Journal of Sleep Research に論文投稿中。</div>
 </div>
 
 <h2>受賞歴</h2>
 <div class="sec">
   <ul class="awards">
-    <li><b>特別賞</b>、第9回データサイエンスコンテスト（東京大学 数理・情報教育研究センター） <span class="yr">2026</span></li>
+    <li><b>特別賞</b>（20以上のチーム中）、第9回データサイエンスコンテスト（東京大学 数理・情報教育研究センター） <span class="yr">2026</span></li>
     <li><b>若手研究者奨励賞（Young Investigator Award）</b>、アジア睡眠学会 <span class="yr">2025</span></li>
     <li><b>味の素奨学金</b>、味の素奨学会 <span class="yr">2025.4–2027.3</span></li>
-    <li><b>非侵襲血糖値モニタリング デモ展示</b>、CES 2024（株式会社Healthcarevision）</li>
     <li><b>ベストプレゼンテーション賞</b>、AWS Robot Delivery Challenge（カスタマイズ部門） <span class="yr">2021</span></li>
     <li><b>文部科学省外国人留学生学習奨励費</b>、日本学生支援機構（JASSO） <span class="yr">2018–2019 ＆ 2016–2017</span></li>
-    <li><b>ベスト16</b>、イチョウ杯英語ディベート大会 <span class="yr">2019</span></li>
     <li><b>中国情報学オリンピック地方大会 入賞</b> <span class="yr">2014</span></li>
   </ul>
 </div>
@@ -154,9 +158,9 @@
 <div class="sec">
   <table class="skills">
     <tr><th>言語</th><td>中国語（ネイティブ）、日本語（ビジネス）、英語（ビジネス）</td></tr>
-    <tr><th>プログラミング・AI</th><td>Python, PyTorch, TensorFlow, scikit-learn, MATLAB, R, C++; 信号処理・時系列解析; LLM / Hugging Face API; RAGシステム設計（チャンク最適化、ベクトルDB: Chroma / FAISS / Pinecone / pgvector）; マルチモーダル生体信号融合・リアルタイム取得（Biosignalsplux）; 画像認識（SAM 2.1によるセグメンテーション、VLMのFew-Shotプロンプト）</td></tr>
+    <tr><th>プログラミング・AI</th><td>Python, PyTorch, TensorFlow, scikit-learn, MATLAB, R, C++; 信号処理・時系列解析; 心電・PPGによるカフレス血圧推定; LLM / Hugging Face API; RAGシステム設計（ベクトルDB）; マルチモーダル生体信号融合・リアルタイム取得（Biosignalsplux）; 画像認識（SAM 2.1、VLMのFew-Shotプロンプト）</td></tr>
     <tr><th>ツール</th><td>Git/GitHub, Jupyter, VS Code; Unity, OpenCV, TouchDesigner; Firebase, AWS (Polly, S3), Google Colab; Photoshop, Canva; Arduino, 基板（PCB）設計, LSL（生体信号ストリーミング）</td></tr>
-    <tr><th>ソフトスキル</th><td>英語ディベート（イチョウ杯ベスト16・8）; 研究発表・ポスター作成; 学際的チームワーク・プロジェクトマネジメント; メンタリング（UTSIP 2025 インターン生メンター）</td></tr>
+    <tr><th>ソフトスキル</th><td>英語ディベート（イチョウ杯ベスト16・8）; 研究発表・ポスター作成; UTSIP 2025 メンター</td></tr>
   </table>
 </div>
 
