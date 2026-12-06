@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>研究概要（博士）｜王 馳景</title>
+<style>
+  :root {
+    --ink: #192931;
+    --accent: #385656;
+    --muted: #3b4d52;
+    --hair: #b9c6c6;
+    --tint: #eaf1f0;
+    --tint2: #d3e2e0;
+    --warm: #b4551f;
+    --fs: 9.5pt;
+    --lh: 1.63;
+  }
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+    font-size: var(--fs); line-height: var(--lh); color: var(--ink); background: #fff;
+    line-break: strict;
+  }
+  .gothic, h2, h3, th, .runhead, .affil, .cap, .lead, .no, figure svg text, .pubs .cat, .key {
+    font-family: "Yu Gothic", "YuGothic", "Noto Sans JP", sans-serif;
+  }
+
+  .page {
+    width: 210mm; min-height: 296.6mm; padding: 12.5mm 17mm 9.5mm;
+    display: flex; flex-direction: column; break-after: page; position: relative;
+  }
+  .page:last-child { break-after: auto; }
+
+  .runhead {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 8.4pt; font-weight: 700; color: var(--accent); letter-spacing: 0.06em;
+    padding-bottom: 2.2mm; border-bottom: 1.4pt solid var(--accent); margin-bottom: 5mm;
+  }
+  .foot {
+    margin-top: auto; padding-top: 2.5mm; text-align: center;
+    font-family: "Yu Gothic", "YuGothic", sans-serif; font-size: 8pt; color: var(--muted);
+  }
+
+  h1 {
+    font-family: "Yu Mincho", "YuMincho", serif; font-weight: 600;
+    font-size: 18.5pt; line-height: 1.35; letter-spacing: 0.01em; margin-bottom: 2mm;
+  }
+  .affil { font-size: 8.4pt; line-height: 1.6; color: var(--muted); margin-bottom: 3.6mm; }
+
+  h2 {
+    font-size: 11pt; font-weight: 700; color: var(--accent); line-height: 1.4;
+    margin: 4mm 0 1.5mm; display: flex; align-items: baseline; gap: 2.2mm;
+    break-after: avoid;
+  }
+  h2 .no {
+    font-size: 8.6pt; color: #fff; background: var(--accent); border-radius: 1.2mm;
+    padding: 0 1.9mm; line-height: 1.75; transform: translateY(-0.2mm);
+  }
+  h2 .src { font-size: 8pt; font-weight: 500; color: var(--muted); margin-left: auto; }
+  .page > h2:first-of-type { margin-top: 0; }
+
+  p { text-align: justify; margin-bottom: 1.5mm; }
+  p:last-child { margin-bottom: 0; }
+  .lead { font-weight: 700; color: var(--accent); font-size: 9.1pt; margin-right: 0.5em; }
+  b, strong { font-family: "Yu Gothic", "YuGothic", sans-serif; font-weight: 700; font-size: 0.96em; }
+  sup { font-size: 0.68em; line-height: 0; }
+
+  .abstract {
+    background: var(--tint); border-left: 2.6pt solid var(--accent);
+    padding: 2.6mm 4mm 2.8mm; margin-bottom: 1mm;
+  }
+  .abstract .key { display: block; font-size: 8.4pt; font-weight: 700; color: var(--accent); letter-spacing: 0.1em; margin-bottom: 0.4mm; }
+
+  .qs { margin: 1mm 0 0; }
+  .qs div { display: flex; gap: 2.4mm; margin-bottom: 0.9mm; }
+  .qs .tag {
+    flex: none; font-family: "Yu Gothic", "YuGothic", sans-serif; font-size: 8.4pt; font-weight: 700;
+    color: var(--accent); border: 0.8pt solid var(--accent); border-radius: 1.2mm;
+    padding: 0 1.8mm; height: 4.9mm; line-height: 4.6mm; margin-top: 0.55mm; white-space: nowrap;
+  }
+
+  table { border-collapse: collapse; width: 100%; font-size: 8.9pt; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 1.25mm 2mm; border-bottom: 0.5pt solid var(--hair); }
+  thead th { font-size: 8.3pt; font-weight: 700; color: var(--accent); border-bottom: 1pt solid var(--accent); white-space: nowrap; }
+  tbody th { font-size: 8.6pt; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  table.tight td, table.tight th { padding: 0.95mm 2mm; }
+  td.none { color: #7a8a8c; }
+  .ph { font-family: "Yu Gothic", "YuGothic", sans-serif; font-size: 7.8pt; font-weight: 700; color: #fff; border-radius: 1mm; padding: 0 1.3mm; margin-right: 1mm; white-space: nowrap; }
+  .ph.mid { background: #5f8f8a; }
+  .ph.late { background: var(--accent); }
+
+  figure { margin: 2.2mm 0 0.8mm; break-inside: avoid; }
+  figure svg { display: block; width: 100%; height: auto; }
+  .cap { font-size: 8pt; line-height: 1.5; color: var(--muted); margin-top: 1.1mm; text-align: left; }
+  .cap b { font-size: 1em; color: var(--ink); }
+
+  .cols { display: flex; gap: 6mm; align-items: flex-start; }
+  .cols > * { flex: 1 1 0; min-width: 0; }
+
+  .note {
+    font-size: 8.6pt; line-height: 1.58; color: var(--muted);
+    border: 0.6pt solid var(--hair); border-radius: 1.2mm; padding: 1.5mm 2.6mm; margin: 1.4mm 0 1.6mm;
+  }
+  .note b { color: var(--ink); }
+
+  ol.plan { list-style: none; counter-reset: plan; }
+  ol.plan li { counter-increment: plan; position: relative; padding-left: 6.2mm; margin-bottom: 1.2mm; text-align: justify; }
+  ol.plan li::before {
+    content: counter(plan); position: absolute; left: 0; top: 0.75mm;
+    width: 4.2mm; height: 4.2mm; border-radius: 50%; background: var(--accent); color: #fff;
+    font-family: "Yu Gothic", "YuGothic", sans-serif; font-size: 7.6pt; font-weight: 700;
+    line-height: 4.2mm; text-align: center;
+  }
+
+  .pubs .cat:first-child { margin-top: 0.6mm; }
+  .pubs .cat {
+    font-size: 9.2pt; font-weight: 700; color: var(--ink);
+    border-bottom: 0.6pt solid var(--hair); padding-bottom: 0.5mm; margin: 2.5mm 0 1.2mm;
+  }
+  .pubs .cat small { font-size: 8pt; font-weight: 500; color: var(--muted); margin-left: 1.5mm; }
+  .pubs ol { list-style: none; }
+  .pubs li { position: relative; padding-left: 6.6mm; margin-bottom: 1.05mm; font-size: 8.7pt; line-height: 1.5; }
+  .pubs li .n { position: absolute; left: 0; top: 0; font-family: "Yu Gothic", "YuGothic", sans-serif; font-size: 8.2pt; font-weight: 700; color: var(--accent); }
+  .pubs li u { text-decoration: underline; text-underline-offset: 1.6pt; text-decoration-thickness: 0.5pt; }
+  .pubs li .v { color: var(--muted); }
+  .pubs li .st { font-family: "Yu Gothic", "YuGothic", sans-serif; font-size: 8pt; font-weight: 700; color: var(--accent); white-space: nowrap; }
+  .pubs .legend { font-size: 8pt; color: var(--muted); font-family: "Yu Gothic", "YuGothic", sans-serif; margin-top: 0.6mm; }
+</style>
+</head>
+<body>
+
+<!-- ===================================================== PAGE 1 -->
+<section class="page">
+  <div class="runhead"><span>研究概要（博士）</span><span>東京大学大学院　王 馳景</span></div>
+
+  <h1>睡眠中の生体信号を用いた翌朝の眠気と認知成績の推定</h1>
+  <p class="affil">東京大学大学院 新領域創成科学研究科 人間環境学専攻 博士後期課程（人間環境情報学分野）　王 馳景<br>
+  指導教員：割澤 伸一 教授、伴 祐樹 准教授　／　共同研究先：ダイキン工業株式会社</p>
+
+  <div class="abstract">
+    <span class="key">要旨</span>
+    <p>睡眠の評価には総睡眠時間や睡眠段階の割合が広く使われるが、本人にとって大切なのは、翌朝どれだけ頭が働くかである。本研究では、睡眠中に計測した心電・呼吸・皮膚電気活動などの生体信号から、翌朝の反応時間・作業記憶・主観的眠気を直接推定することを目指した。健康な成人男性20名・59夜のデータにTransformerモデルを適用し、脳波を使わずに、反応時間を決定係数0.68〜0.77、眠気をF1スコア最大0.81で推定できた。さらに32名の解析から、翌朝の成績との関連は夜の中盤・後半の生理指標に集中し、起床後1時間以内に限られることを示した。</p>
+  </div>
+
+  <h2><span class="no">1</span>背景と目的</h2>
+  <p>睡眠不足や質の低い睡眠は、翌日の覚醒度、反応の速さ、作業記憶を低下させ、仕事の生産性や安全に影響する。睡眠の質は通常、総睡眠時間や睡眠段階の割合で評価されるが、その算出には脳波を含む睡眠ポリグラフ検査が必要で、日常的に測り続けるには負担が大きい。また、睡眠段階という要約を経由すると、自律神経活動のように翌日の状態に関わりうる情報が失われる。そこで本研究では、次の二つの問いを立てた。</p>
+  <div class="qs">
+    <div><span class="tag">問い1</span><span>脳波を使わず、心電・呼吸・皮膚電気活動といった装着しやすいセンサだけで、翌朝の状態をどこまで推定できるか。</span></div>
+    <div><span class="tag">問い2</span><span>夜のどの時間帯の、どの生体信号が、朝のどの時点の成績と結びつくのか。</span></div>
+  </div>
+
+  <h2><span class="no">2</span>「翌朝の状態」の定義</h2>
+  <p>翌朝の状態は一つの数値では表せない。起床直後は睡眠慣性によって成績が一時的に下がり、数時間かけて回復するためである。そこで下の3指標を、就寝前（20:00）と、起床直後（06:00）、1時間後（07:00）、3時間後（09:00）に測定し、時点ごとに分けて扱った（図1）。</p>
+  <table class="tight" style="margin-top:1.2mm">
+    <thead><tr><th>指標</th><th>課題</th><th>表すもの</th></tr></thead>
+    <tbody>
+      <tr><th>反応時間</th><td>精神運動覚醒課題（PVT）：画面の円の色が変わったらすぐに押す</td><td>覚醒度と持続的注意。500 ms以上の遅い反応（ラプス）の割合も用いる</td></tr>
+      <tr><th>作業記憶</th><td>3-back課題：3問前の計算結果の一の位を答える（50問）</td><td>正答率</td></tr>
+      <tr><th>主観的眠気</th><td>スタンフォード眠気尺度（SSS）、カロリンスカ眠気尺度（KSS）</td><td>本人が感じている眠気</td></tr>
+    </tbody>
+  </table>
+
+  <figure style="margin-top:4.5mm">
+    <svg viewBox="0 0 760 232" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="実験の流れと解析の全体像">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#385656"/></marker>
+      </defs>
+      <!-- timeline -->
+      <text x="0" y="13" font-size="11.5" font-weight="700" fill="#385656">1夜の流れ</text>
+      <line x1="24" y1="62" x2="742" y2="62" stroke="#9fb2b2" stroke-width="1.2"/>
+      <rect x="150" y="42" width="372" height="40" rx="5" fill="#d3e2e0" stroke="#385656" stroke-width="1"/>
+      <text x="336" y="58.5" font-size="11.5" font-weight="700" fill="#192931" text-anchor="middle">睡眠中の生体信号を連続記録</text>
+      <text x="336" y="74" font-size="10.5" fill="#192931" text-anchor="middle">心電・呼吸・皮膚電気活動・筋電／脳波（睡眠段階）</text>
+      <!-- test markers -->
+      <g font-size="10.5" text-anchor="middle" fill="#192931">
+        <circle cx="60" cy="62" r="6.5" fill="#fff" stroke="#385656" stroke-width="2"/>
+        <text x="60" y="38" font-weight="700">就寝前テスト</text><text x="60" y="26" fill="#3b4d52">基準</text>
+        <text x="60" y="98" font-weight="700">20:00</text>
+        <text x="150" y="98" fill="#3b4d52">22:00 消灯</text>
+        <circle cx="560" cy="62" r="6.5" fill="#b4551f"/>
+        <text x="560" y="38" font-weight="700">テスト①</text><text x="560" y="26" fill="#3b4d52">起床直後</text>
+        <text x="560" y="98" font-weight="700">06:00</text>
+        <circle cx="632" cy="62" r="6.5" fill="#385656"/>
+        <text x="632" y="38" font-weight="700">テスト②</text><text x="632" y="26" fill="#3b4d52">1時間後</text>
+        <text x="632" y="98" font-weight="700">07:00</text>
+        <circle cx="716" cy="62" r="6.5" fill="#385656"/>
+        <text x="716" y="38" font-weight="700">テスト③</text><text x="716" y="26" fill="#3b4d52">3時間後</text>
+        <text x="716" y="98" font-weight="700">09:00</text>
+      </g>
+      <!-- pipeline -->
+      <text x="0" y="128" font-size="11.5" font-weight="700" fill="#385656">解析の流れ</text>
+      <line x1="336" y1="84" x2="336" y2="110" stroke="#385656" stroke-width="1.2" stroke-dasharray="3 3"/>
+      <path d="M336 110 H125 V140" fill="none" stroke="#385656" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+      <path d="M638 104 V140" fill="none" stroke="#385656" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#ar)"/>
+
+      <rect x="24" y="144" width="202" height="80" rx="5" fill="#eaf1f0" stroke="#385656" stroke-width="1"/>
+      <text x="125" y="165" font-size="11.5" font-weight="700" text-anchor="middle" fill="#192931">特徴量の抽出</text>
+      <text x="125" y="184" font-size="10.5" text-anchor="middle" fill="#192931">心拍変動、呼吸数・振幅、</text>
+      <text x="125" y="199" font-size="10.5" text-anchor="middle" fill="#192931">皮膚コンダクタンス反応など</text>
+      <text x="125" y="214" font-size="10.5" text-anchor="middle" fill="#192931">解析1では25種の時系列を使用</text>
+
+      <line x1="228" y1="184" x2="262" y2="184" stroke="#385656" stroke-width="1.4" marker-end="url(#ar)"/>
+
+      <rect x="266" y="144" width="268" height="37" rx="5" fill="#fff" stroke="#385656" stroke-width="1"/>
+      <text x="278" y="160" font-size="11" font-weight="700" fill="#385656">解析1</text>
+      <text x="316" y="160" font-size="11" font-weight="700" fill="#192931">Transformerによる推定</text>
+      <text x="278" y="174.5" font-size="10" fill="#192931">一晩の時系列から翌朝の指標を直接推定</text>
+      <rect x="266" y="187" width="268" height="37" rx="5" fill="#fff" stroke="#385656" stroke-width="1"/>
+      <text x="278" y="203" font-size="11" font-weight="700" fill="#385656">解析2・3</text>
+      <text x="331" y="203" font-size="11" font-weight="700" fill="#192931">統計モデルによる関連の検定</text>
+      <text x="278" y="217.5" font-size="10" fill="#192931">夜の時間帯別、同じ人の夜どうしの比較</text>
+
+      <line x1="536" y1="184" x2="548" y2="184" stroke="#385656" stroke-width="1.4" marker-end="url(#ar)"/>
+
+      <rect x="552" y="144" width="184" height="80" rx="5" fill="#eaf1f0" stroke="#385656" stroke-width="1"/>
+      <text x="644" y="165" font-size="11.5" font-weight="700" text-anchor="middle" fill="#192931">翌朝の指標</text>
+      <text x="644" y="184" font-size="10.5" text-anchor="middle" fill="#192931">反応時間・作業記憶・眠気</text>
+      <text x="644" y="199" font-size="10.5" text-anchor="middle" fill="#192931">06:00／07:00／09:00</text>
+      <text x="644" y="214" font-size="10.5" text-anchor="middle" fill="#192931">就寝前（20:00）を基準に比較</text>
+    </svg>
+    <div class="cap"><b>図1</b>　実験の流れと解析の全体像。一晩の生体信号を説明変数、翌朝3時点の指標を目的変数とした。</div>
+  </figure>
+
+  <div class="foot">1 / 4</div>
+</section>
+
+<!-- ===================================================== PAGE 2 -->
+<section class="page">
+  <div class="runhead"><span>研究概要（博士）</span><span>東京大学大学院　王 馳景</span></div>
+
+  <h2><span class="no">3</span>実験とデータ</h2>
+  <p>参加者は、規則的な生活リズムを持つ健康な成人男性である（月経周期が自律神経指標に与える影響を避けるため、男性に限定した）。参加者は週1回、同じ曜日に実験室で就寝した。最初の2夜は環境に慣れるための順応夜とし、続く4夜を解析対象とした。消灯は22:00、起床は06:00である。睡眠中は心電図（ECG）、呼吸（RIP）、皮膚電気活動（EDA）、腹部の筋電図（EMG）を1 kHzで記録し、単チャンネル脳波計で睡眠段階を判定した。室内の温度・湿度・CO<sub style="font-size:0.7em">2</sub>濃度は環境センサで監視した。</p>
+  <p>本研究はダイキン工業株式会社との共同研究であり、東京大学の倫理審査委員会の承認と、参加者の書面による同意を得て実施した。私は筆頭著者として、実験の実施とデータ収集、生体信号の前処理と特徴量抽出、推定モデルの構築、統計解析、論文執筆を担当した。</p>
+
+  <h2><span class="no">4</span>解析1：脳波を使わずに翌朝の状態を推定する<span class="src">業績 [3][4][8]</span></h2>
+
+  <p><span class="lead">方法</span>20名の本実験夜のうち、アーチファクトの除去と信号品質の確認を通過した59夜を用いた。各夜の信号から、心拍変動（pNN20、RMSSD、LF/HFなど）、呼吸数と呼吸振幅、皮膚コンダクタンス反応の回数と振幅、筋電位の実効値など25種の特徴量を算出し、参加者ごとに標準化した。この時系列を3層のTransformerエンコーダ（埋め込み64次元、8ヘッド）に入力し、06:00・07:00・09:00それぞれについて、反応時間（PVTの中央値）と3-back正答率を回帰で、眠気（SSS）を分類で推定した。性能は4分割交差検証で評価した。</p>
+
+  <div class="cols" style="margin-top:2.4mm">
+    <div style="flex: 0.82 1 0">
+      <table class="tight">
+        <thead><tr><th colspan="2">表1　データと設定</th></tr></thead>
+        <tbody>
+          <tr><th>参加者</th><td>健康な成人男性20名（28.4 ± 4.9歳）</td></tr>
+          <tr><th>夜数</th><td>59夜（品質確認後）</td></tr>
+          <tr><th>入力</th><td>ECG・呼吸・EDA・筋電から25特徴量</td></tr>
+          <tr><th>出力</th><td>反応時間、3-back正答率、眠気<br>× 06:00／07:00／09:00</td></tr>
+          <tr><th>モデル</th><td>Transformerエンコーダ（3層）</td></tr>
+          <tr><th>評価</th><td>4分割交差検証</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <figure style="margin:0">
+      <svg viewBox="0 0 440 214" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="時点別の推定性能">
+        <g stroke="#d5dddd" stroke-width="0.8">
+          <line x1="44" y1="20" x2="432" y2="20"/><line x1="44" y1="50" x2="432" y2="50"/><line x1="44" y1="80" x2="432" y2="80"/>
+          <line x1="44" y1="110" x2="432" y2="110"/><line x1="44" y1="140" x2="432" y2="140"/>
+        </g>
+        <line x1="44" y1="170" x2="432" y2="170" stroke="#385656" stroke-width="1.2"/>
+        <g font-size="10" fill="#3b4d52" text-anchor="end">
+          <text x="38" y="173.5">0</text><text x="38" y="143.5">0.2</text><text x="38" y="113.5">0.4</text>
+          <text x="38" y="83.5">0.6</text><text x="38" y="53.5">0.8</text><text x="38" y="23.5">1.0</text>
+        </g>
+        <!-- legend -->
+        <g font-size="10" fill="#192931">
+          <rect x="262" y="2" width="10" height="10" fill="#b4551f"/><text x="276" y="11">06:00</text>
+          <rect x="318" y="2" width="10" height="10" fill="#385656"/><text x="332" y="11">07:00</text>
+          <rect x="374" y="2" width="10" height="10" fill="#9dbab6"/><text x="388" y="11">09:00</text>
+        </g>
+        <!-- reaction time R2: 0.77 0.77 0.68 -->
+        <g font-size="10.5" font-weight="700" fill="#192931" text-anchor="middle">
+          <rect x="57" y="54.5" width="30" height="115.5" fill="#b4551f"/><text x="72" y="50">0.77</text>
+          <rect x="93" y="54.5" width="30" height="115.5" fill="#385656"/><text x="108" y="50">0.77</text>
+          <rect x="129" y="68" width="30" height="102" fill="#9dbab6"/><text x="144" y="63.5">0.68</text>
+          <!-- 3-back R2: 0.76 0.69 0.60 -->
+          <rect x="186" y="56" width="30" height="114" fill="#b4551f"/><text x="201" y="51.5">0.76</text>
+          <rect x="222" y="66.5" width="30" height="103.5" fill="#385656"/><text x="237" y="62">0.69</text>
+          <rect x="258" y="80" width="30" height="90" fill="#9dbab6"/><text x="273" y="75.5">0.60</text>
+          <!-- sleepiness F1: 0.70 0.81 0.71 -->
+          <rect x="315" y="65" width="30" height="105" fill="#b4551f"/><text x="330" y="60.5">0.70</text>
+          <rect x="351" y="48.5" width="30" height="121.5" fill="#385656"/><text x="366" y="44">0.81</text>
+          <rect x="387" y="63.5" width="30" height="106.5" fill="#9dbab6"/><text x="402" y="59">0.71</text>
+        </g>
+        <g font-size="11" font-weight="700" fill="#192931" text-anchor="middle">
+          <text x="108" y="188">反応時間</text><text x="237" y="188">3-back正答率</text><text x="366" y="188">眠気</text>
+        </g>
+        <g font-size="10" fill="#3b4d52" text-anchor="middle">
+          <text x="108" y="203">決定係数 R²</text><text x="237" y="203">決定係数 R²</text><text x="366" y="203">F1スコア</text>
+        </g>
+      </svg>
+      <div class="cap"><b>図2</b>　全25特徴量を用いたモデルの時点別の推定性能（4分割交差検証の平均）。</div>
+    </figure>
+  </div>
+
+  <p style="margin-top:2.6mm"><span class="lead">結果</span>反応時間の決定係数は0.68〜0.77（近似95%信頼区間0.64〜0.80）、3-back正答率は0.60〜0.76であった。眠気の分類のF1スコアは07:00で最も高く0.81、06:00と09:00は0.70と0.71であった（図2）。</p>
+
+  <div class="note"><b>指標の読み方</b>　決定係数（R<sup>2</sup>）は、実測値のばらつきのうちモデルが説明できた割合を表し、1に近いほどよい。F1スコアは、分類の適合率と再現率の調和平均で、同じく1に近いほどよい。</div>
+
+  <p><span class="lead">どの信号が効いたか</span>Shapley値を用いて、各特徴量が推定にどれだけ寄与したかを調べた。反応時間の推定では、副交感神経活動を反映する心拍変動指標（pNN20、RMSSD）、交感・副交感神経のバランス（LF/HF）、皮膚コンダクタンス反応の回数の寄与が大きかった。作業記憶の推定では、心拍変動に加えて、呼吸の安定性（平均呼吸数とその標準偏差）が上位に入った。指標によって、手がかりとなる生体信号が異なることが分かる。</p>
+
+  <p><span class="lead">センサを減らせるか</span>呼吸ベルトと筋電電極を外し、心電と皮膚電気活動の2種類だけを残しても、反応時間の決定係数の低下は0.20未満にとどまり、元の性能の75%以上を保った。脳波計も睡眠段階の判定も使わず、2種類のセンサで翌朝の状態を見積もれる可能性を示す結果である。</p>
+
+  <p><span class="lead">先行検討との関係</span>この解析に先立ち、15名・51夜・23特徴量で同じ枠組みを検証し、反応時間の決定係数0.57〜0.74、眠気のF1スコア0.65〜0.85を得ていた。本解析では参加者を増やし、体動を反映する筋電を加えても、同程度の精度が得られることを確かめた。</p>
+
+  <p><span class="lead">限界</span>参加者は男性20名で、統制された実験室での結果である。認知課題も3種類に限られる。女性を含むより大きな集団で、また自宅など実生活の環境で、同じ精度が得られるかは今後の検証を要する。</p>
+
+  <div class="foot">2 / 4</div>
+</section>
+
+<!-- ===================================================== PAGE 3 -->
+<section class="page">
+  <div class="runhead"><span>研究概要（博士）</span><span>東京大学大学院　王 馳景</span></div>
+
+  <h2><span class="no">5</span>解析2：夜のどの時間帯が、朝のいつの成績と結びつくか<span class="src">業績 [2]</span></h2>
+
+  <p><span class="lead">方法</span>解析1は「推定できる」ことを示したが、夜のどの時間帯の生理状態が重要なのかは分からない。そこで32名（20〜50歳、平均33.4歳）の脳波・心電・皮膚電気活動・呼吸を対象に、各夜の睡眠区間（入眠から最終覚醒まで）を前半・中盤・後半に3等分し、区間ごとに特徴量を算出した。翌朝の各指標は、就寝前（20:00）からの変化量として扱った。特徴量ごとに、参加者をランダム切片とする線形混合モデルを当てはめ、多重比較はBenjamini–Hochberg法で偽発見率を制御した（q &lt; 0.05）。</p>
+
+  <table style="margin-top:1.6mm">
+    <thead><tr><th>表2　有意な関連（q &lt; 0.05）</th><th>06:00（起床直後）</th><th>07:00</th><th>09:00</th></tr></thead>
+    <tbody>
+      <tr><th>反応時間</th>
+        <td><span class="ph late">後半</span>心拍変動（RMSSDなど）が大きい夜ほど遅い<br><span class="ph mid">中盤</span>皮膚コンダクタンス反応の振幅が大きい夜ほど遅い</td>
+        <td><span class="ph late">後半</span>心拍変動<br><span class="ph mid">中盤</span>皮膚コンダクタンス反応の振幅<br>（同じ向きの関連が持続）</td>
+        <td class="none">なし</td></tr>
+      <tr><th>反応の不安定さ<br><span style="font-weight:500;font-size:7.8pt">フライングと500 ms超の<br>遅延の割合</span></th>
+        <td><span class="ph mid">中盤</span>脳波のα・β・σ帯域パワーが大きい夜ほど不安定<br><span class="ph late">後半</span>LF/HFが低い夜ほど不安定</td>
+        <td class="none">なし</td><td class="none">なし</td></tr>
+      <tr><th>主観的眠気（KSS）</th>
+        <td class="none">なし</td>
+        <td><span class="ph mid">中盤</span>心拍変動のHFピーク周波数が高い夜ほど眠気が弱い（1件のみ）</td>
+        <td class="none">なし</td></tr>
+      <tr><th>作業記憶（3-back）</th><td class="none">なし</td><td class="none">なし</td><td class="none">なし</td></tr>
+    </tbody>
+  </table>
+
+  <p style="margin-top:2mm"><span class="lead">結果と解釈</span>有意な関連は反応時間に関する指標に集中し、夜の中盤・後半の特徴量と、起床後1時間以内の成績のあいだに限られた（表2）。起床に近い時間帯に副交感神経活動が優位な夜ほど、起床直後の反応が遅い。これは睡眠慣性が強いことと整合し、09:00には関連が消えていた。なお、夜間の心拍変動が高いこと自体は一般に良好な回復の指標であり、この関連は覚醒への移行期に限ったものである。主観的眠気は生理指標との対応が弱かった。3-backは、起床直後に正答率が偶然水準に近いセッションがあり、課題への取り組みが安定しなかったため、結論を保留した。以上は探索的な関連の解析であり、因果関係を示すものではない。</p>
+
+  <h2><span class="no">6</span>解析3：同じ人の夜どうしを比べる個人内解析<span class="src">業績 [1]</span></h2>
+
+  <div class="cols">
+    <div style="flex: 1.12 1 0">
+      <p><span class="lead">方法</span>解析2は、「朝の成績」をいつ測るかで結論が変わりうることを示している。そこで、同じ人の複数の夜を比べる個人内解析を行った（26名・85夜）。参加者の固定効果モデルを用い、就寝前の成績と夜の順序を調整したうえで、睡眠中に検出された徐波の平均振幅と、PVTのラプス率との関連を時点別に推定した。</p>
+      <p><span class="lead">結果</span>徐波の振幅が本人の普段より1標準偏差大きい夜は、06:00のラプス率が1.8ポイント高かった（95%信頼区間0.7〜3.0）。09:00には関連が検出されず（−0.4、同−1.2〜0.5）、就寝前の20:00を目的変数とした陰性対照でも関連はなかった（図3）。この関連は当初「06:00から09:00にかけての改善が大きい」という形で見つかったが、時点別に分けると、その多くは09:00の成績が良いことではなく、06:00の成績が悪いことによるものであった。</p>
+    </div>
+    <figure style="margin:0.6mm 0 0">
+      <svg viewBox="0 0 440 254" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="徐波振幅とラプス率の関連">
+        <rect x="62" y="10" width="88" height="206" fill="#f1f3f3"/>
+        <g stroke="#d5dddd" stroke-width="0.8">
+          <line x1="62" y1="18" x2="432" y2="18"/><line x1="62" y1="82" x2="432" y2="82"/><line x1="62" y1="210" x2="432" y2="210"/>
+        </g>
+        <line x1="62" y1="146" x2="432" y2="146" stroke="#385656" stroke-width="1.1"/>
+        <g font-size="10.5" fill="#3b4d52" text-anchor="end">
+          <text x="56" y="21.5">+4</text><text x="56" y="85.5">+2</text><text x="56" y="149.5">0</text><text x="56" y="213.5">−2</text>
+        </g>
+        <text transform="translate(16 114) rotate(-90)" font-size="10.5" fill="#3b4d52" text-anchor="middle">ラプス率の差（ポイント）</text>
+        <!-- 20:00 negative control: -0.04 [-0.83, 0.76] -->
+        <g stroke="#7f9796" stroke-width="1.6" fill="#7f9796">
+          <line x1="106" y1="121.7" x2="106" y2="172.6"/><line x1="100" y1="121.7" x2="112" y2="121.7"/><line x1="100" y1="172.6" x2="112" y2="172.6"/>
+          <circle cx="106" cy="147.3" r="5" stroke="none"/>
+        </g>
+        <!-- 06:00: 1.83 [0.70, 2.96] -->
+        <g stroke="#b4551f" stroke-width="1.8" fill="#b4551f">
+          <line x1="200" y1="51.3" x2="200" y2="123.6"/><line x1="194" y1="51.3" x2="206" y2="51.3"/><line x1="194" y1="123.6" x2="206" y2="123.6"/>
+          <circle cx="200" cy="87.4" r="5.5" stroke="none"/>
+        </g>
+        <!-- 07:00: 0.52 [-0.43, 1.48]   09:00: -0.36 [-1.24, 0.51] -->
+        <g stroke="#385656" stroke-width="1.6" fill="#385656">
+          <line x1="295" y1="98.6" x2="295" y2="159.8"/><line x1="289" y1="98.6" x2="301" y2="98.6"/><line x1="289" y1="159.8" x2="301" y2="159.8"/>
+          <circle cx="295" cy="129.4" r="5" stroke="none"/>
+          <line x1="390" y1="129.7" x2="390" y2="185.7"/><line x1="384" y1="129.7" x2="396" y2="129.7"/><line x1="384" y1="185.7" x2="396" y2="185.7"/>
+          <circle cx="390" cy="157.5" r="5" stroke="none"/>
+        </g>
+        <g font-size="11" font-weight="700">
+          <text x="118" y="139" fill="#5f7675">−0.04</text>
+          <text x="214" y="91.5" fill="#b4551f">+1.83</text>
+          <text x="308" y="125" fill="#385656">+0.52</text>
+          <text x="402" y="172" fill="#385656">−0.36</text>
+        </g>
+        <g font-size="11.5" font-weight="700" fill="#192931" text-anchor="middle">
+          <text x="106" y="232">20:00</text><text x="200" y="232">06:00</text><text x="295" y="232">07:00</text><text x="390" y="232">09:00</text>
+        </g>
+        <g font-size="10" fill="#3b4d52" text-anchor="middle">
+          <text x="106" y="247">就寝前（陰性対照）</text><text x="200" y="247">起床直後</text><text x="295" y="247">1時間後</text><text x="390" y="247">3時間後</text>
+        </g>
+      </svg>
+      <div class="cap"><b>図3</b>　徐波の平均振幅が個人内で1標準偏差大きい夜のラプス率の差。点は推定値、縦線は95%信頼区間（26名・85夜）。</div>
+    </figure>
+  </div>
+
+  <p style="margin-top:1.6mm"><span class="lead">結果の確からしさ</span>この関連は、約3,600通りの組み合わせを調べた探索的な解析から選んだものであり、推定値は過大である可能性が高い。実際、選択の条件を外したすべての適格な夜（34名・126夜）では、06:00の推定値は0.9（95%信頼区間−0.1〜1.9）に縮小した。また、振幅の小さい波まで含むように徐波の定義を変えると、関連は再現しなかった。論文では、探索で得た結果と検証を要する点を区別して報告している。</p>
+
+  <div class="foot">3 / 4</div>
+</section>
+
+<!-- ===================================================== PAGE 4 -->
+<section class="page">
+  <div class="runhead"><span>研究概要（博士）</span><span>東京大学大学院　王 馳景</span></div>
+
+  <h2><span class="no">7</span>まとめと今後の計画</h2>
+  <p>装着しやすいセンサで測った睡眠中の生体信号から、翌朝の反応時間や眠気を一定の精度で推定できること、そして関連の現れ方は夜の時間帯と朝の測定時点によって異なることを示した。「翌朝の成績」は測る時刻を決めて初めて解釈できる、というのが三つの解析に共通する結論である。今後は次の三点に取り組む。</p>
+  <ol class="plan" style="margin-top:1.2mm">
+    <li><b>新しい参加者での検証</b>　探索的に得た関連を、解析計画を事前に定めたうえで新規データで検証する。</li>
+    <li><b>推定から介入へ</b>　生体信号から温冷感を2分ごとに推定し、エアコンの設定温度を自動調整するシステムを試作した。5名の予備実験では、起床後の温冷感が固定設定よりも中立に近かった（7段階で4が中立：4.2対3.2）<span class="gothic" style="font-size:8pt;color:var(--muted);white-space:nowrap">［業績5］</span>。現在は参加者を増やした検証と並行して、生理信号の時系列から5分先の温熱快適性を予測するモデルを構築している（18名、参加者単位で分けた交差検証でmacro-F1 0.70〜0.76）。</li>
+    <li><b>対象と環境の拡大</b>　女性を含む集団、自宅での計測、より長い注意課題へ広げ、一般化できる範囲を確かめる。</li>
+  </ol>
+  <p style="margin-top:1.4mm">負担の小さいセンサで日常の生理状態を測り、本人の機能や自覚症状と結びつけるという本研究の枠組みは、睡眠や疲労が問題となる疾患の経過観察や、臨床試験における客観的な評価指標の検討にも応用できると考えている。</p>
+
+  <h2 style="margin-top:4.2mm"><span class="no">8</span>研究業績<span class="src">下線は本人。国際会議発表はすべて筆頭著者</span></h2>
+  <div class="pubs">
+
+    <div class="cat">投稿論文<small>学術誌</small></div>
+    <ol>
+      <li><span class="n">[1]</span><u>Chijing Wang</u>（筆頭著者）. Slow-wave amplitude and early-morning vigilance: an exploratory within-person, multi-night study. <span class="v"><i>Journal of Sleep Research</i>.</span> <span class="st">投稿中</span></li>
+    </ol>
+
+    <div class="cat">国際会議発表<small>査読あり</small></div>
+    <ol>
+      <li><span class="n">[2]</span><u>Chijing Wang</u>, Ryota Nitto, Yuki Ban, Miki Nakai, Jun’ichi Shimizu, Tomoyoshi Ashikaga, Shin’ichi Warisawa. Differential Contributions of Physiological Features Across Early, Mid, and Late Sleep Phases to Next Morning Cognitive Performance. <span class="v">International Conference on Bio-inspired Systems and Signal Processing (BIOSIGNALS 2026), Marbella, Spain, March 2026. Full Paper.</span></li>
+      <li><span class="n">[3]</span><u>Chijing Wang</u>, Ryota Nitto, Yuki Ban, Miki Nakai, Jun’ichi Shimizu, Tomoyoshi Ashikaga, Shin’ichi Warisawa. Estimating Daytime Productivity from Sleep-Time Biosignals with a Reduced Feature Set. <span class="v">World Sleep 2025, Singapore, September 2025. ポスター発表.</span></li>
+      <li><span class="n">[4]</span><u>Chijing Wang</u>, Ryota Nitto, Takuo Kuroki, Yuki Ban, Miki Nakai, Jun’ichi Shimizu, Tomoyoshi Ashikaga, Shin’ichi Warisawa. Constructing a Transformer-Based Model to Infer Daytime Productivity from Biometric Information During Sleep. <span class="v">Human Systems Engineering and Design (IHSED 2024), AHFE Open Access, vol. 158, 2024. doi:10.54941/ahfe1005541</span></li>
+      <li><span class="n">[5]</span><u>Chijing Wang</u>, Ryota Nitto, Yuki Ban, Miki Nakai, Jun’ichi Shimizu, Tomoyoshi Ashikaga, Shin’ichi Warisawa. Closed-Loop Air Conditioning Based on Physiological Signals to Mitigate Thermal Stress During Sleep: A Pilot Study. <span class="v">The Augmented Humans International Conference 2026 (AHs 2026), Okinawa, Japan, March 2026. ACM. doi:10.1145/3795011.3797383</span></li>
+    </ol>
+
+    <div class="cat">国内学会発表</div>
+    <ol>
+      <li><span class="n">[6]</span><u>王 馳景</u>，中井 美希，日塔 諒太，伴 祐樹，清水 淳一，今井 洋輔，割澤 伸一．人間のサーカディアンリズムに沿った空調制御が睡眠の質と翌日の認知機能に与える影響．<span class="v">日本睡眠学会第49回定期学術集会，2025年6月．</span></li>
+      <li><span class="n">[7]</span><u>王 馳景</u>，日塔 諒太，伴 祐樹，中井 美希，清水 淳一，今井 洋輔，割澤 伸一．8時間睡眠条件下における起床時コルチゾール反応と睡眠の質指標の関連．<span class="v">日本睡眠学会第49回定期学術集会，2025年6月．</span></li>
+      <li><span class="n">[8]</span><u>王 馳景</u>，日塔 諒太，黒木 琢央，伴 祐樹，中井 美希，清水 淳一，足利 朋義，割澤 伸一．睡眠時生体情報から日中生産性を推測するTransformerベースモデルの構築．<span class="v">情報処理学会第86回全国大会，5X-04，2024年3月．</span></li>
+      <li><span class="n">[9]</span><u>王 馳景</u>，大西 直，三井 琳子，千葉 直樹，石黒 凜．ABWオフィスにおける能動的移動を含むビーコン行動指標と生産性の職種別分析．<span class="v">2026年度人工知能学会全国大会（JSAI 2026），2026年．（松尾研究所でのインターンシップにおける研究）</span></li>
+    </ol>
+
+    <div class="cat">受賞・奨学金</div>
+    <ol>
+      <li><span class="n">[10]</span>アジア睡眠学会（Asian Society of Sleep Medicine）若手研究者奨励賞（Young Investigator Award），2025年．</li>
+      <li><span class="n">[11]</span>公益財団法人味の素奨学会 奨学生，2025年4月〜2027年3月．</li>
+    </ol>
+  </div>
+
+  <div class="foot">4 / 4</div>
+</section>
+
+</body>
+</html>
